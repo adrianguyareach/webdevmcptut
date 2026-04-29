@@ -1,0 +1,65 @@
+[
+  {
+    "id": "usr_001",
+    "name": "Ada Lovelace",
+    "email": "ada@example.com",
+    "address": "London, UK",
+    "phone": "+44 20 7123 4567"
+  },
+  {
+    "id": "usr_002",
+    "name": "Alan Turing",
+    "email": "alan@example.com",
+    "address": "Manchester, UK",
+    "phone": "+44 161 234 5678"
+  },
+  {
+    "id": "usr_003",
+    "name": "Grace Hopper",
+    "email": "grace@example.com",
+    "address": "Arlington, VA, USA",
+    "phone": "+1 703 555 0100"
+  },
+  {
+    "id": "usr_004",
+    "name": "Margaret Hamilton",
+    "email": "margaret@example.com",
+    "address": "Cambridge, MA, USA",
+    "phone": "+1 617 555 0199"
+  },
+  {
+    "id": "ab42486c-fb76-491b-b851-f32ab1b479dc",
+    "name": "Adrian",
+    "email": "guya",
+    "address": "123",
+    "phone": "4432323"
+  },
+  {
+    "id": "a32e9213-9dd6-4a70-b340-1b597451a14d",
+    "name": "Adrian",
+    "email": "guya",
+    "address": "123",
+    "phone": "4432323"
+  },
+  {
+    "id": "fa4c78cf-b249-409f-99e1-69e14a2e89ab",
+    "name": "Sandra",
+    "email": "Guya",
+    "address": "123",
+    "phone": "4432323"
+  },
+  {
+    "id": "c8f91e22-4d6b-4e2f-a103-9e8d7c6b5a40",
+    "name": "Otieno",
+    "email": "otieno@example.com",
+    "address": "",
+    "phone": ""
+  },
+  {
+    "id": "6b0718cf-16be-4c4c-b455-426288ba2639",
+    "name": "Lovable",
+    "email": "adrian@gmail.com",
+    "address": "23456",
+    "phone": "12345678"
+  }
+]
